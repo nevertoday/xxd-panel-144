@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 144｜Geometric Knockout Linework: redraws the key subject of a photo in slim, clean, vector-like structural lines anchored by one regular geometric colour block; where the subject enters the block it appears in white knockout or negative shape, outside it returns to line or a single solid colour, and parts break out of or cut across the block's edge, with an occasional star, dotted line or tiny geometric mark, in 1–3 brightened colours from the photo on white or very pale ground, a small seal-like core in very large whitespace and a few words in any language. Defaults to a left–right 7:6 comparison (photo left, design right, 50:50); 3:4 top–bottom only when chosen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-144 or asks for knockout line art, geometric block with negative space or break-the-frame minimal graphics from a photo.",
+  "skill_description": "XXD Panel 144｜Big One-Colour Circle: redraws the key subject of a photo in slim, clean, vector-like structural lines anchored by one regular geometric colour block; where the subject enters the block it appears in white knockout or negative shape, outside it returns to line or a single solid colour, and parts break out of or cut across the block's edge, with an occasional star, dotted line or tiny geometric mark, in 1–3 brightened colours from the photo on white or very pale ground, a small seal-like core in very large whitespace and a few words in any language. Defaults to a left–right 7:6 comparison (photo left, design right, 50:50); 3:4 top–bottom only when chosen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-144 or asks for knockout line art, geometric block with negative space or break-the-frame minimal graphics from a photo.",
   "short_description": "单色大圆·正负形反白·咖啡杯垫：细线描主体压进一块几何色块里反白显形，再越出边框，默认左右 7:6",
   "zh-CN": {
     "name": "单色大圆·正负形反白·咖啡杯垫",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Geometric Knockout Linework",
+    "name": "Big One-Colour Circle · Figure-Ground Cutout · Coffee Coaster",
+    "old_name": "Geometric Knockout Linework",
+    "open": "It feels like a big round colour stamp pressed onto warm ivory paper, with the subject growing across its edge. Most of the paper stays bare, with just a few lines of English.",
+    "points": [
+      {
+        "title": "Detailed lamp, bare tube",
+        "text": "In the vintage bicycle headlamp design, the casing and lens fill a rust-orange circle. The bicycle's slanted upright tube crosses the circle, outlined in a fine line and left blank inside. Filling in the lamp brings out its metallic gleam; leaving the tube bare keeps it from stealing the show.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "Waves in fine lines, solid palms",
+        "text": "In the seaside image, white surf on the left and palms on the right balance each other. Beyond the blue circle, the waves break into fine lines, making the left side feel light and open. At the lower right, the palms and rocks are solid dark blue, pulling that side together.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "The big circle and fine lines each have a job. Use the source image's main colour for the circle, then show details inside it with a figure-ground cutout. Fine lines extending beyond the circle can cross its edge and catch the eye. In your prompt, just specify a figure-ground cutout inside the circle and fine linework outside.",
+    "trick_prompt": "Minimal poster on a warm ivory background, a solid circle in the source image's main colour as an anchor, subject overlapping the circle's edge; figure-ground cutout inside the circle, fine linework outside; generous whitespace with a few English words.",
+    "when": "Use this with photos that have a clear outline and a strong main colour. A busy background is fine: try a bunch of flowers, a lamp or palm trees.",
     "tagline": "Redraws your photo's subject in fine lines over one geometric colour block: knocked out in white inside it, back to line outside.",
     "look": "The subject is summarised in slim, clean, restrained vector-like lines, keeping only the essential outline and a few inner lines. One regular geometric colour block anchors the picture: where the subject enters the block it shows as a white knockout or negative shape, and once it leaves it turns back into line or a single solid colour, sometimes breaking out of, overlapping or cutting the block's edge. A star burst, dotted line or tiny geometric mark may appear for balance. Only one to three brightened colours come from the photo, on white, off-white or a very pale ground. The core is as small as a seal, set in wide whitespace with a few words or a short phrase.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "幾何白抜きと破枠線描",
-    "tagline": "細い線描と一つの幾何の色面で写真の主役を描き直し、色面の中では白抜き、外に出ると線に戻します。",
+    "name": "大きな単色円・白抜きの図柄・コーヒーカップのコースター",
+    "old_name": "幾何白抜きと破枠線描",
+    "open": "生成りの紙に色の大きな円をひとつ押し、その縁をまたいで景色が伸びていくようです。広い余白に、英語の文字が数行だけ添えられています。",
+    "points": [
+      {
+        "title": "灯りは描き込み、支柱は余白",
+        "text": "レトロな自転車のライトの絵では、ライトの本体とレンズが橙赤色の円の中にぎっしり描かれています。斜めに横切る支柱は細い線で縁取るだけで、支柱の部分は描き込まず、空けています。ライトを描き込むと金属の光沢が出て、支柱を空白にすると主役の邪魔をしません。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "波は細線に、ヤシはベタ塗り",
+        "text": "海辺の絵では、白い波とヤシの木が左右に分かれ、軽さと重さを作っています。青い円からはみ出す波は細い線で描かれ、左側に軽やかな広がりが生まれます。右下のヤシの木と岩礁は濃い青で塗りつぶされ、そちら側を引き締めています。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "大きな円と細い線に、それぞれ役割を持たせます。大きな円は元の写真の主色で塗り、白抜きの細部を受け止めます。円の外へ伸びる細い線が枠からはみ出し、目を引きます。プロンプトでは、円の中を白抜きにし、外を線描にすると指定すれば十分です。",
+    "trick_prompt": "生成りの背景のミニマルなポスター。元の画像のメインカラーで正円を描いて土台にし、モチーフを円にまたがらせて重ねる。円の中は白抜き、円の外は細い線描にする。大きな余白に英語を少量添える。",
+    "when": "輪郭がはっきりしていて、主色が目を引く写真に向いています。背景が雑然としていても大丈夫です。花束、ライト、ヤシの木などに使えます。",
+    "tagline": "写真の主役を細い線描とひとつの幾何学的な色面で描き直します。色面の中では白抜きにし、枠を越えた部分は線描に戻します。",
     "look": "主役は細く、すっきりと控えめなベクター風の線でまとめ、必要な輪郭と数本の内側の線だけを残します。画面には規則的な幾何の色面が一つあり、それが要になります。主役が色面に入った部分は白抜きや反転した形で現れ、外に出ると線描や単色の形に戻り、ところどころ色面の縁を越えたり、覆ったり、断ち切ったりします。バランスのために星形、点線、小さな幾何の記号を少し添えることもあります。色は写真から 1〜3 色だけを明るく澄ませ、白、生成り、ごく淡い地と合わせます。中心は小さな印のような大きさで、周りは大きな余白。単語か短い一言を添えます。",
     "traits": [
-      "細いベクター風線描",
-      "一つの幾何の色面",
+      "細いベクター風の線描",
+      "ひとつの幾何学的な色面",
       "白抜き",
-      "枠を破るはみ出し",
-      "切手のような小さな核",
-      "標準は左右 7:6"
+      "枠を越える描写",
+      "切手のような小さな中心",
+      "標準は左右7:6"
     ],
     "good": [
       "数本の線で説明できる輪郭のはっきりした主役：鳥、自転車に乗る人、ランプ、家",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "기하 백색 반전 선묘",
-    "tagline": "가는 선묘와 기하 색면 하나로 사진의 주인공을 다시 그리고, 색면 안에서는 흰색으로 반전, 밖에서는 선으로 돌아옵니다.",
+    "name": "단색 큰 원 · 도지 반전 · 커피 컵받침",
+    "old_name": "기하 백색 반전 선묘",
+    "open": "미색 종이에 큼직한 색 원을 찍고, 풍경이 원의 테두리를 넘어 자라난 듯해요. 넓은 여백에는 영어 몇 줄만 놓였어요.",
+    "points": [
+      {
+        "title": "램프는 꽉 채우고, 세로 관은 비우기",
+        "text": "빈티지 자전거 헤드램프 그림은 램프 몸체와 유리 덮개를 주황빛 빨간 원 안에 빼곡히 그렸어요. 비스듬히 가로지르는 관은 가는 선으로만 둘러 윤곽을 잡고 속은 비워 뒀어요. 램프를 꽉 채워야 금속의 반짝임이 살아나고, 관을 비워 둬야 시선이 분산되지 않아요.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "흩어지는 파도, 짙게 칠한 야자수",
+        "text": "바닷가 그림은 왼쪽의 흰 파도와 오른쪽의 야자수가 시각적 무게를 나눠 맡아요. 파도는 파란 원 밖으로 뻗으며 가는 선들로 흩어져 왼쪽을 가볍고 느슨하게 만들어요. 오른쪽 아래 야자수와 바위는 짙은 파란색으로 꽉 채워 그쪽을 단단히 잡아 줘요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "큰 원과 가는 선에 역할을 나눠 주세요. 큰 원은 원본 사진의 주조색으로 바탕을 만들고, 그 안의 세부는 도지 반전으로 드러내요. 원 밖으로 나오는 가는 선은 프레임을 깨며 시선을 끌어요. 프롬프트에는 원 안은 도지 반전, 원 밖은 가는 선화라고 정하면 돼요.",
+    "trick_prompt": "미색 바탕의 미니멀 포스터, 원본의 주조색으로 원을 그려 바탕으로 삼고, 피사체가 원을 가로질러 겹치도록 배치; 원 안은 도지 반전, 원 밖은 가는 선화; 넓은 여백과 적은 영어 문구.",
+    "when": "윤곽이 또렷하고 눈에 띄는 주조색이 있는 사진에 잘 맞아요. 배경이 복잡해도 괜찮아요. 꽃 한 다발, 램프 하나, 야자수 같은 소재요.",
+    "tagline": "사진 속 피사체를 가는 선화와 기하학적 색면 하나로 다시 그려요. 색면 안쪽은 흰색으로 비우고, 테두리 밖으로 나온 부분은 다시 선으로 표현해요.",
     "look": "주인공은 가늘고 깔끔하며 절제된 벡터풍 선으로 정리하고, 꼭 필요한 윤곽과 안쪽 선 몇 개만 남깁니다. 화면에는 규칙적인 기하 색면 하나가 중심을 잡습니다. 주인공이 색면 안으로 들어간 부분은 흰색 반전이나 음각 형태로 드러나고, 밖으로 나오면 다시 선묘나 단색 형태가 되며, 군데군데 색면 경계를 뚫고 나가거나 덮거나 끊습니다. 균형을 위해 별 모양, 점선, 작은 기하 기호를 조금 둘 수 있습니다. 색은 사진에서 1~3가지만 골라 밝고 맑게 다듬어 흰색, 미색, 아주 연한 바탕과 맞춥니다. 중심은 작은 도장만 한 크기이고 주변은 넓은 여백이며, 단어나 짧은 문장을 곁들입니다.",
     "traits": [
-      "가는 벡터풍 선묘",
-      "하나의 기하 색면",
-      "흰색 반전",
-      "틀을 깨는 돌출",
-      "우표 같은 작은 중심",
-      "기본은 좌우 7:6"
+      "가느다란 벡터풍 선화",
+      "기하학적 색면 하나",
+      "흰색으로 비워 내기",
+      "프레임을 벗어나는 구성",
+      "작은 우표 같은 중심부",
+      "기본 좌우 7:6 비율"
     ],
     "good": [
       "선 몇 개로 설명되는 윤곽이 분명한 주인공: 새, 자전거 타는 사람, 램프, 집",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "خط هندسي بتفريغ أبيض",
-    "tagline": "يعيد رسم العنصر الرئيسي في صورتك بخطوط رفيعة فوق كتلة لونية هندسية واحدة: مفرّغ بالأبيض داخلها، وخطاً من جديد خارجها.",
+    "name": "دائرة كبيرة بلون واحد · عكس الشكل والأرضية · قاعدة أكواب القهوة",
+    "old_name": "خط هندسي بتفريغ أبيض",
+    "open": "كأن دائرة كبيرة مطبوعة بلون واحد استقرت على ورق عاجي، ثم نمت منها ملامح المشهد وعبرت حافتها. تترك مساحة واسعة من الورق الفارغ، ومعها بضعة أسطر بالإنجليزية.",
+    "points": [
+      {
+        "title": "رأس المصباح ممتلئ، وأنبوبه بلا تفاصيل",
+        "text": "في صورة مصباح الدراجة العتيق، رُسم غلاف المصباح وعدسته بتفاصيل كثيفة داخل الدائرة ذات اللون البرتقالي المحمر. أما الأنبوب المائل الذي يخترق الدائرة، فاقتصر رسمه على خط رفيع يحدد حافته، وظل سطحه خالياً. كثافة التفاصيل في رأس المصباح تبرز لمعان المعدن، وترك سطح الأنبوب بلا تلوين يمنعه من منافسة المصباح على الانتباه.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "موج يتناثر ونخيل مصمت",
+        "text": "في صورة الساحل، تمنح الأمواج البيضاء على اليسار المشهد خفة، بينما يضيف النخيل على اليمين ثقلاً. تتناثر خطوط الأمواج التي تخرج من الدائرة الزرقاء، فيبدو الجانب الأيسر خفيفاً ومنساباً. وفي أسفل اليمين، رُسمت أشجار النخيل والصخور الساحلية بالأزرق الداكن ككتلة مصمتة، فبدا ذلك الجانب أكثر تماسكاً.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "للدائرة الكبيرة والخطوط الرفيعة وظيفتان مختلفتان. تحمل الدائرة اللون الأساسي في الصورة الأصلية، وتحتضن التفاصيل البيضاء. أما الخطوط الرفيعة التي تعبر حافتها فتجذب النظر بكسر الإطار. عند كتابة الموجّه، يكفي تحديد التفاصيل البيضاء داخل الدائرة والخطوط الرفيعة خارجها.",
+    "trick_prompt": "ملصق بسيط بخلفية عاجية، دائرة بلون الصورة الأصلية الأساسي لتكون قاعدة، الموضوع يعبر حافة الدائرة ويتراكب معها؛ تفاصيل بيضاء داخل الدائرة، وخطوط رفيعة خارجها؛ مساحة فارغة واسعة وبضعة أسطر بالإنجليزية.",
+    "when": "للصور ذات حدود واضحة ولون أساسي لافت، حتى لو كانت الخلفية مزدحمة: باقة زهور أو مصباح أو نخيل.",
+    "tagline": "يعيد رسم العنصر الرئيسي في صورتك بخطوط رفيعة وكتلة هندسية واحدة: يظهر بالأبيض داخلها، ويعود إلى خطوط عند تجاوز الإطار.",
     "look": "يُختصر العنصر بخطوط رفيعة نظيفة مقتصدة تشبه الرسوم المتجهية، لا تحتفظ إلا بالخط الخارجي الأساسي وبضعة خطوط داخلية. وتثبّت الصورةَ كتلةٌ لونية هندسية منتظمة واحدة: حيث يدخل العنصر الكتلة يظهر تفريغاً أبيض أو شكلاً سالباً، وحين يخرج منها يعود خطاً أو لوناً مصمتاً واحداً، وأحياناً يخترق حافة الكتلة أو يغطيها أو يقطعها. قد تظهر نجمة صغيرة أو خط منقّط أو علامة هندسية دقيقة لتحقيق التوازن. لا تُؤخذ من الصورة إلا لون إلى ثلاثة ألوان مُفتَّحة، على أرضية بيضاء أو كريمية أو فاتحة جداً. النواة صغيرة بحجم ختم وسط فراغ واسع، مع كلمات قليلة أو عبارة قصيرة.",
     "traits": [
-      "خطوط رفيعة شبه متجهية",
-      "كتلة لونية هندسية واحدة",
+      "رسم خطي رفيع بأسلوب متجهي",
+      "كتلة هندسية واحدة",
       "تفريغ أبيض",
-      "كسر الإطار",
-      "نواة صغيرة كالطابع",
-      "يسار–يمين 7:6 افتراضياً"
+      "تجاوز الإطار",
+      "عنصر مركزي صغير كطابع بريدي",
+      "نسبة افتراضية 7:6 بين العرض والارتفاع"
     ],
     "good": [
       "عناصر بخط خارجي واضح تشرحها بضعة خطوط: طائر، شخص على دراجة، مصباح، بيت",

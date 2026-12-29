@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 144｜Geometric Knockout Linework
+# XXD Panel 144｜Big One-Colour Circle · Figure-Ground Cutout · Coffee Coaster
 
 **Redraws your photo's subject in fine lines over one geometric colour block: knocked out in white inside it, back to line outside.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It feels like a big round colour stamp pressed onto warm ivory paper, with the subject growing across its edge. Most of the paper stays bare, with just a few lines of English.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Detailed lamp, bare tube"><br><strong>Detailed lamp, bare tube</strong><br>In the vintage bicycle headlamp design, the casing and lens fill a rust-orange circle. The bicycle's slanted upright tube crosses the circle, outlined in a fine line and left blank inside. Filling in the lamp brings out its metallic gleam; leaving the tube bare keeps it from stealing the show.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Waves in fine lines, solid palms"><br><strong>Waves in fine lines, solid palms</strong><br>In the seaside image, white surf on the left and palms on the right balance each other. Beyond the blue circle, the waves break into fine lines, making the left side feel light and open. At the lower right, the palms and rocks are solid dark blue, pulling that side together.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The big circle and fine lines each have a job. Use the source image's main colour for the circle, then show details inside it with a figure-ground cutout. Fine lines extending beyond the circle can cross its edge and catch the eye. In your prompt, just specify a figure-ground cutout inside the circle and fine linework outside.
+
+Copy this line:
+
+> Minimal poster on a warm ivory background, a solid circle in the source image's main colour as an anchor, subject overlapping the circle's edge; figure-ground cutout inside the circle, fine linework outside; generous whitespace with a few English words.
+
+**When to use it:** Use this with photos that have a clear outline and a strong main colour. A busy background is fine: try a bunch of flowers, a lamp or palm trees.
+
+**Formerly:** Geometric Knockout Linework<br>**Keywords:** Slim vector-like linework · One geometric colour block · White knockout · Breaking the frame · Small stamp-like core · Left–right 7:6 by default
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 144 prompt.
 
-- **What it looks like:** The subject is summarised in slim, clean, restrained vector-like lines, keeping only the essential outline and a few inner lines. One regular geometric colour block anchors the picture: where the subject enters the block it shows as a white knockout or negative shape, and once it leaves it turns back into line or a single solid colour, sometimes breaking out of, overlapping or cutting the block's edge. A star burst, dotted line or tiny geometric mark may appear for balance. Only one to three brightened colours come from the photo, on white, off-white or a very pale ground. The core is as small as a seal, set in wide whitespace with a few words or a short phrase.
-- **Keywords:** Slim vector-like linework · One geometric colour block · White knockout · Breaking the frame · Small stamp-like core · Left–right 7:6 by default
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
